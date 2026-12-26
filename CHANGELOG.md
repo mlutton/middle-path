@@ -18,6 +18,11 @@ Entries name what changed in this repository and nothing else.
 
 - Tester rules and a verdict template are added; the roles and glossary pages say the Program Manager drafts the wording of what leaves, which the Owner approves; the verdict-format page adds the six-field verdict, an extra-roles section and the extra-roles-invalid reason; the what's-next page says the review rule is still one verdict per head.
 
+## v0.1.3-extra-roles, 2026-11-04
+
+- The readiness decision takes an optional `ExtraRoles` input that can only raise the required roles; a verdict carries its provenance, direct or carried; and a pure `carry` decision says whether a second-role verdict could cross a merge of main. The walking skeleton calls neither `readiness` nor `carry`.
+- The verdict-format and what's-next pages, a page on how a private workspace uses Middle Path, and ADRs 0010 and 0011 are added; the README and vision pages gain links.
+
 ## v0.1.1-docs, 2026-10-21
 
 A documentation tag, published after the walking skeleton and after

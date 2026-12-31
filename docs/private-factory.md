@@ -8,7 +8,7 @@ this repository's code does.
 ## What this repository contains today
 
 <!-- facts-block:start (generated; do not edit by hand) -->
-Tags, in the order they were published: v0.1.0-skeleton, v0.1.1-docs, v0.1.2-merge-gate, v0.1.3-extra-roles.
+Tags, in the order they were published: v0.1.0-skeleton, v0.1.2-merge-gate, v0.1.1-docs, v0.1.3-extra-roles, v0.1.4-review-rules, v0.1.5-factory-picture, v0.1.6-example-test, v0.1.6.1-whats-next.
 Packages in `components/middle-path`: ports, story, packet, review, merge, slice.
 Published seam: `mp_ports.__all__` (the list of names is generated from the package).
 <!-- facts-block:end -->

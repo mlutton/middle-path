@@ -30,8 +30,8 @@ accepted.
 
 **Today and design.** Admit and Publish, the two doors of
 [ADR 0002](adr/0002-audience-and-the-two-doors.md), are design: today work is
-opened as a ticket and the Owner posts publicly by hand. The merge is the
-Owner's in both.
+opened as a ticket, and AI agents open issues and pull requests without
+Publish. The merge is the Owner's in both.
 
 ## 2. A round's life
 

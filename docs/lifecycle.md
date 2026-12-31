@@ -64,15 +64,16 @@ the path to a merge.
 
 ## Human gates
 
-In this flow, three things are done by the Owner alone. By rule, no agent
+In this flow, two things are done by the Owner alone. By rule, no agent
 does them. ADR 0001 lists what the Owner holds more widely.
 
 - **Merge.** Only the Owner merges. The cost is throughput. The benefit is
   one accountable decision per change.
 - **Install on a live system.** Only the Owner runs the reviewed Owner card.
-- **Public posting.** For now, agents draft issues, comments and reviews for
-  public repositories, and the Owner posts them. That holds until the publish
-  door in [ADR 0002](adr/0002-audience-and-the-two-doors.md) exists.
+
+Public posting is not one of them. AI agents open issues and pull requests on
+public repositories; the publish door in
+[ADR 0002](adr/0002-audience-and-the-two-doors.md) is not built.
 
 A review verdict, or a dismissal of a finding, is itself a claim to be
 checked. It is not a fact until the file behind it says so.

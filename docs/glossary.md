@@ -205,8 +205,8 @@ _Avoid_: visibility, classification
 
 **Door**:
 One of the two scripts through which anything crosses the factory's boundary:
-Admit inward and Publish outward (design; not yet built). Today the Owner posts
-publicly by hand.
+Admit inward and Publish outward (design; not yet built). Today AI agents open
+pull requests and issues without them.
 _Avoid_: gateway, API
 
 **Admit**:

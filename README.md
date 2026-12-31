@@ -32,8 +32,9 @@ The thesis:
   still kept by hand.
 - **Two doors.** In the design, nothing enters execution without a work
   order behind it, and nothing leaves without passing the one script that
-  holds public credentials; every artifact carries an audience. Today the
-  Owner posts publicly by hand.
+  holds public credentials; every artifact carries an audience. Today AI
+  agents open pull requests and issues here without that script, and the
+  Owner merges.
 
 ## What you can do with this repository today
 
@@ -104,7 +105,7 @@ The v0.1.2-merge-gate tag added typed review verdicts and a pure readiness decis
   files kept in a private repository, partly by hand.
 - **The scripts in the design.** Release, close, publish and admit are not all
   scripts yet, and the one script that holds public credentials is still
-  design. Today the Owner posts publicly by hand.
+  design. Today AI agents open pull requests and issues here without it.
 - **Protection from untrusted input.** The factory assumes that work orders
   arrive already made safe. No such gate is part of it today.
 - **The rest of the design.** The glossary marks the objects and mechanisms that

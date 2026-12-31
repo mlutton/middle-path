@@ -8,9 +8,8 @@ and it does not claim the factory is secure.
 
 ## What holds today
 
-- **The Owner is the publication point.** One person pushes, opens pull
-  requests and merges on this repository. By rule, agents prepare drafts and
-  do not post to it. [ADR 0001](docs/adr/0001-the-factorys-objects-and-roles.md)
+- **The Owner is the merge point.** AI agents open pull requests and issues
+  on this repository, and the Owner merges. [ADR 0001](docs/adr/0001-the-factorys-objects-and-roles.md)
   lists the Owner's decisions, and [ADR 0002](docs/adr/0002-audience-and-the-two-doors.md)
   describes the two doors that work passes through.
 - **This tag crossed from the private workspace through a checked
@@ -39,8 +38,8 @@ and it does not claim the factory is secure.
 - **One point of control.** The Owner can delete records and rewrite history.
   The record is kept in git, which preserves history, but not every file in it is
   append-only yet.
-- **The publishing door is still manual.** The one script that holds public
-  credentials is design. Today the Owner posts publicly by hand, and nothing
+- **The publishing door is not built.** The one script that holds public
+  credentials is design. Today AI agents post without it, and nothing
   automatically refuses a private value on its way out beyond the checks above.
 - **Untrusted input.** The factory assumes that work orders reaching it were
   made safe by something else. No such gate is part of it today.

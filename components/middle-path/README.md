@@ -24,7 +24,10 @@ verdicts at that head. Its closed reasons are `no-verdict-at-head`,
 `missing-role:primary`, `missing-role:second`, or `extra-roles-invalid`.
 Invalid extra evidence returns `extra-roles-invalid` before examining verdicts.
 A caller supplies role slots;
-the core has no tier table or reviewer registry. The older synthetic merge
+the core has no tier table or reviewer registry. `mp_merge.carry(old_head, new_head, facts)`
+is a pure decision about whether a second-role verdict could cross a merge of main,
+from the `MergeFacts` the caller supplies. It returns a `Carry` (carried or not, with
+a reason) and builds no verdict; the slice does not call it. The older synthetic merge
 result is named `MergeDecision` to distinguish it from a review decision.
 `Verdict` requires an explicit `Decision`, valid head, nonempty reviewer, and
 `Role`; `Rule` requires a tuple of `Role` values. Construction raises

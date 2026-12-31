@@ -12,9 +12,8 @@ and a record of who walked it.
 
 An orchestration layer for building software with AI coding agents under
 platform-engineering discipline. It is being extracted from a private
-workspace where it has run since September 2026, building a real product in
-public ([agent-brain](https://github.com/mlutton/agent-brain)) and publishing
-numbers about itself while it did.
+workspace where it has run since September 2026, building a real product and
+publishing numbers about itself while it did.
 
 The thesis:
 

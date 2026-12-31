@@ -47,7 +47,8 @@ holds today or is part of the design.
 - **Two doors.** In the design, nothing enters execution without a work order
   behind it, and nothing leaves except through the one script that holds public
   credentials ([ADR 0002](adr/0002-audience-and-the-two-doors.md)). Every
-  artifact will carry an audience. Today a person posts publicly by hand.
+  artifact will carry an audience. Today AI agents open pull requests and
+  issues without that script, and the Owner merges.
 - **Everything a step needs comes in with the work.** In the design, a step works from
   what its work order and brief give it. If something is missing, it stops and
   asks instead of guessing, and the question and the answer are recorded on the
@@ -88,7 +89,7 @@ of the factory yet; the current focus is building the factory itself. This is a 
 
 ## Where it stands
 
-This is a single-operator factory today. Nine decisions are published as
+This is a single-operator factory today. Eleven decisions are published as
 [ADRs](adr/), and more will follow. A walking skeleton is published; the rest of the code
 will arrive in pieces, each with a clear contract and tests.
 
